@@ -23,5 +23,5 @@ mimalloc = ["dep:mimalloc"]
 [dependencies]
 getrandom.workspace = true
 microtypo-core.workspace = true
-mimalloc = { version = "0.1.52", default-features = false, optional = true }
+mimalloc = { version = "3.7.3", default-features = false, optional = true }
 serde_json.workspace = true
